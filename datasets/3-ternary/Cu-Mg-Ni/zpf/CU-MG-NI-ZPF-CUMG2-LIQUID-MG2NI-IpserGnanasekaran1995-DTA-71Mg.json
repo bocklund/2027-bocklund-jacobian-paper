@@ -1,0 +1,20 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["CUMG2", "LIQUID", "MG2NI"],
+  "conditions": {"P": 101325, "T": [1036.45, 1002.55, 1002.85, 972.85, 971.65, 960.35, 913.85, 843.25, 845.05]},
+  "output": "ZPF",
+  "values": [
+    [["LIQUID", ["MG", "NI"], [0.71, 0.29]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.23]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.195]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.188]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.145]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.145]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.097]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.007]], ["CUMG2", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.71, 0.0]], ["CUMG2", ["MG", "NI"], [null, null]]]
+  ],
+  "reference": "IpserGnanasekaran1995",
+  "bibtex": "IpserGnanasekaran1995",
+  "comment": "Liquidus arrests from DTA (heating and cooling at 2 K/min; p. 187-188) of the alloys with 71 at.% Mg (0.0, 6.0, 9.5, 10.2, 14.5 (two alloys), 19.3, 23.0, 28.3 and 29.0 at.% Cu, rest Ni; p. 187, prepared separately from the elements, composition 'within approx. +-1 at.%', p. 189) of Ipser, Gnanasekaran, Boser and Mikler (1995), Fig. 5 (p. 189). Marker centres digitized from the 300 dpi page image: axes calibrated on the labelled ticks on both opposite edges of the frame (piecewise linear between ticks, iso-lines straight between the two edges; the scan is rotated by about 0.5-0.7 degrees), marker centres read on zoomed crops (reading uncertainty about 2 px = 0.7 C); the x position only identifies the alloy, whose nominal composition is used. Legend: '^, v: liquidus on heating or cooling, resp.'. Where an alloy has both markers the encoded T is their mean (for a ^ directly above a v, drawn as a diamond, the centre of the pair; this does not depend on whether the symbols are centred on the point); a single marker is used as read (+- half a symbol height, about 3.5 C, if drawn beside its point). The two 14.5 at.% Cu alloys are two stacked diamonds, encoded as two rows (which alloy is which is not stated). In C, alloy at.% Cu (markers read -> encoded): 0.0 (heating 763 -> 763 C); 6.0 (heating 734, cooling 725 -> 729 C); 9.5 (heating/cooling diamond 730 -> 730 C); 10.2 (heating 705, cooling 695 -> 700 C); 14.5 (heating/cooling diamond 698 -> 698 C); 14.5 (heating/cooling diamond 687 -> 687 C); 19.3 (heating 641 -> 641 C); 28.3 (heating/cooling diamond 570 -> 570 C); 29.0 (heating/cooling diamond 572 -> 572 C). Encoding: LIQUID at the alloy composition with the primary phase unspecified, the primary phase from the fields of Fig. 5: Mg2Ni (MG2NI, 'Mg2Ni + L') for 0-19.3 at.% Cu, CuMg2 (CUMG2, 'CuMg2 + L') for 28.3 and 29.0 at.% Cu. The 0.0 and 29.0 at.% Cu alloys are binary Mg-Ni and Cu-Mg alloys. The same alloys are also drawn in Figs. 2-4 on a coarser scale (19.3 at.% Cu at 638 C in Fig. 2; the two 14.5 at.% Cu alloys at 698 and 688 C in Fig. 3; 9.5 and 10.2 at.% Cu at 729 and 698 C in Fig. 4, within 3 C of Fig. 5) and are not repeated. Not encoded: the 'other thermal effects' (open circles at about 485-520 C: the binary Mg-Ni eutectic at 510 C for 0 at.% Cu and the start of the monovariant L = Mg2Ni + Mg, or CuMg2 + Mg, of alloys inside two-phase fields, without phase compositions); the XRD point '+' (dataset -723K). Questionable: the authors state that their thermal effects between 67 and 90 at.% Mg were 'several degrees higher than expected' (p. 191); the 29.0 at.% Cu binary Cu-Mg alloy (CuMg2 primary at 71 at.% Mg) is drawn above the congruent melting point of CuMg2 (about 568 C), which is not possible; the 10.2 at.% Cu alloy lies about 30 C below the 9.5 at.% Cu alloy and below the authors' line, and the 19.3 at.% Cu alloy (641 C) 33 C below the 70.8 at.% Mg alloy of Fig. 2 (x(Cu)/x(Ni) = 2, i.e. 19.5 at.% Cu, 674 C)."
+}

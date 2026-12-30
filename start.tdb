@@ -1,0 +1,42 @@
+$ Starting database for ESPEI's parameter generation. ESPEI adds every other phase and parameter.
+$
+$ Magnetic parameters, which ESPEI does not generate:
+$   FCC Ni from the SGTE unary database (A.T. Dinsdale, Calphad 15 (1991) 317);
+$   FCC Cu-Ni from M.A. Turchanin, P.G. Agraval, A.R. Abdulov (2007), citing Jansson (1987),
+$   as in the SGTE binary collection's CuNi-07Tur.tdb.
+$
+$ Endmembers without data: formation energy of +5 kJ/mol-atom (15 kJ per formula unit) from the
+$ elements' reference states, so that these hypothetical compounds are unstable but the phases can
+$ dissolve the solutes the data report. The antisite endmembers of C36 in Mg-Ni (MG:MG, MG:NI, NI:NI)
+$ are those of the first description of M.H.G. Jacobs, P.J. Spencer, Calphad 22 (1998) 513, Table 2,
+$ per formula unit, which give the narrow homogeneity range of MgNi2.
+
+ELEMENT VA VACUUM 0 0 0 !
+ELEMENT CU FCC_A1 63.546 5004.1 33.15 !
+ELEMENT MG HCP_A3 24.305 4998.0 32.671 !
+ELEMENT NI FCC_A1 58.69 4787.0 29.796 !
+
+TYPE_DEFINITION % SEQ * !
+TYPE_DEFINITION & GES A_P_D FCC_A1 MAGNETIC -3.0 0.28 !
+
+PHASE FCC_A1 %& 2 1 1 !
+CONSTITUENT FCC_A1 :CU,MG,NI:VA: !
+PHASE LAVES_C15 % 2 2 1 !
+CONSTITUENT LAVES_C15 :CU,MG,NI:CU,MG: !
+PHASE LAVES_C36 % 2 2 1 !
+CONSTITUENT LAVES_C36 :CU,MG,NI:MG,NI: !
+PHASE MG2NI % 2 2 1 !
+CONSTITUENT MG2NI :MG:CU,NI: !
+
+PARAMETER TC(FCC_A1,NI:VA;0) 298.15 633; 6000 N !
+PARAMETER BMAGN(FCC_A1,NI:VA;0) 298.15 0.52; 6000 N !
+PARAMETER TC(FCC_A1,CU,NI:VA;0) 298.15 -935.5; 6000 N !
+PARAMETER TC(FCC_A1,CU,NI:VA;1) 298.15 -594.9; 6000 N !
+PARAMETER BMAGN(FCC_A1,CU,NI:VA;0) 298.15 -0.7316; 6000 N !
+PARAMETER BMAGN(FCC_A1,CU,NI:VA;1) 298.15 -0.3174; 6000 N !
+
+PARAMETER G(LAVES_C15,NI:CU;0) 1 2*GHSERNI#+GHSERCU#+15000; 10000 N !
+PARAMETER G(LAVES_C36,CU:NI;0) 1 2*GHSERCU#+GHSERNI#+15000; 10000 N !
+PARAMETER G(LAVES_C36,MG:MG;0) 1 3*GHSERMG#+2294.1176583+61.7647059*T; 10000 N !
+PARAMETER G(LAVES_C36,MG:NI;0) 1 2*GHSERMG#+GHSERNI#+3000; 10000 N !
+PARAMETER G(LAVES_C36,NI:NI;0) 1 3*GHSERNI#+15764.706+20.588235*T; 10000 N !

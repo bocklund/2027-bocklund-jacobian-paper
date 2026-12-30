@@ -1,0 +1,28 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "conditions": {"P": 101325, "T": [1380.1, 1384.3, 1386.4, 1393.8, 1402.5, 1405.7, 1408.8, 1413.0, 1420.6, 1421.6, 1426.1, 1430.1, 1438.1, 1441.2, 1449.3]},
+  "output": "ZPF",
+  "values": [
+    [["FCC_A1", ["NI"], [0.0472]], ["LIQUID", ["NI"], [0.03]]],
+    [["FCC_A1", ["NI"], [0.0507]], ["LIQUID", ["NI"], [0.0324]]],
+    [["FCC_A1", ["NI"], [0.0591]], ["LIQUID", ["NI"], [0.0376]]],
+    [["FCC_A1", ["NI"], [0.0807]], ["LIQUID", ["NI"], [0.0454]]],
+    [["FCC_A1", ["NI"], [0.0935]], ["LIQUID", ["NI"], [0.0604]]],
+    [["FCC_A1", ["NI"], [0.1065]], ["LIQUID", ["NI"], [0.0626]]],
+    [["FCC_A1", ["NI"], [0.1163]], ["LIQUID", ["NI"], [0.0722]]],
+    [["FCC_A1", ["NI"], [0.1346]], ["LIQUID", ["NI"], [0.09]]],
+    [["FCC_A1", ["NI"], [0.1428]], ["LIQUID", ["NI"], [0.0961]]],
+    [["FCC_A1", ["NI"], [0.1565]], ["LIQUID", ["NI"], [0.0885]]],
+    [["FCC_A1", ["NI"], [0.1687]], ["LIQUID", ["NI"], [0.1072]]],
+    [["FCC_A1", ["NI"], [0.1702]], ["LIQUID", ["NI"], [0.1146]]],
+    [["FCC_A1", ["NI"], [0.1867]], ["LIQUID", ["NI"], [0.1152]]],
+    [["LIQUID", ["NI"], [0.1267]], ["FCC_A1", ["NI"], [null]]],
+    [["FCC_A1", ["NI"], [0.2226]], ["LIQUID", ["NI"], [0.153]]]
+  ],
+  "weight": 20.0,
+  "reference": "Bastow1971",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Bastow1971",
+  "comment": "Digitized from Turchanin2007 Fig. 2 (Cu-rich liquidus/solidus, magnified), diamond markers '[2]' = Bastow & Kirkwood (1971), electron-microprobe analysis of samples quenched from the L+(Cu,Ni) two-phase region. All 29 [2] markers lie in Fig. 2 (they also appear in Fig. 1; Fig. 1 and Fig. 2 positions agree within 0.0007 x_Ni and 0.3 K, Fig. 2 values used). Marker centres taken from the PDF vector paths (start point of the internal tick = symbol centre); axes calibrated by linear fit to the tick marks (residual <0.001 K; calculated curves meet the Cu axis at 1357.87 K vs. 1357.77 K stated). 28 markers form 14 pairs plotted at identical temperatures (identical PDF y-coordinate), one near the calculated liquidus and one near the solidus; these are encoded as tie-lines (lower-Ni point = LIQUID, higher-Ni point = FCC_A1). One unpaired marker (x_Ni=0.1267 at 1441.2 K, near/above the liquidus) is encoded as a liquidus point with null FCC_A1 composition. Compositions are mole fractions as plotted by Turchanin (x_Ni axis); whether/how Turchanin converted from the original (possibly wt.%) values could not be checked. Estimated digitization uncertainty ~0.001 x_Ni and ~0.5 K relative to the plotted points."
+}

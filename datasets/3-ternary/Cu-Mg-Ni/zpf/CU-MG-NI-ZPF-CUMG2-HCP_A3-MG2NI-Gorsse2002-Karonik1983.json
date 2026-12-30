@@ -1,0 +1,17 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["CUMG2", "HCP_A3", "MG2NI"],
+  "conditions": {"P": 101325, "T": [673.15]},
+  "output": "ZPF",
+  "values": [
+    [
+      ["HCP_A3", ["MG", "NI"], [null, null]],
+      ["MG2NI", ["MG", "NI"], [0.6666666666666666, 0.08333333333333333]],
+      ["CUMG2", ["MG", "NI"], [null, null]]
+    ]
+  ],
+  "reference": "Karonik1983",
+  "bibtex": "Gorsse2002",
+  "primary_source": "Karonik1983",
+  "comment": "Three-phase equilibrium (Mg) + Mg2Ni + Mg2Cu (HCP_A3 + MG2NI + CUMG2) at 673 K in the Mg-rich corner (40-100 mass% Mg; microscopy and X-ray diffraction) of Karonik et al. (1983), as reported by Gorsse and Shiflet (2002), pp. 64-65: 'Three phase equilibrium was established that involves HCP, Mg2Ni and Mg2Cu. The maximum solubility of Cu in Mg2Ni was found at 25 at.%, and the Ni in Mg2Cu did not exceed 3 at.%. The width of the ternary extension of Mg2Ni was estimated to be not larger than 0.5 at.%. The solubility of Cu and Ni in HCP appeared to be negligible.' Table 3 (p. 74), transcribed: Mg2Ni 25 at.% Cu at 673 K, Mg2Cu < 2 at.% Ni at 673 K (ref. 12). Fig. 16 (673 K section, p. 83) marks Karonik's two phase compositions with open squares on the x(Mg) = 2/3 line; digitized (600 dpi, triangle calibrated on its corners): Mg2Cu at x(Ni) = 0.010, Mg2Ni at x(Ni) = 0.080 (25.0 at.% Cu), +/-0.005. Xiong et al. (2008), Fig. 5 (400 C), draws the same two points as open circles at x(Ni) = 0.008 and 0.067 (+/-0.005; 26 at.% Cu), and used Karonik's data in its optimization (p. 677). Encoding: MG2NI at x(Mg) = 2/3 exactly with 25 at.% Cu, x(Ni) = 1/12 (Table 3; the composition of the Mg2Ni vertex of the triangle, which Karonik's 'maximum solubility' and the figure place there); CUMG2 unknown (measured 1 at.% Ni in the figure, < 2-3 at.% in the text; the CUMG2 model has no Ni); HCP_A3 unknown (reported as pure Mg; left unspecified). 673 K is read as 400 C = 673.15 K. Note: with every vertex on a line compound or unknown, ESPEI's ZPF error cannot form a target hyperplane for this triangle (the Mg2Ni vertex alone leaves the chemical potentials undetermined), so the dataset contributes no driving force as encoded."
+}

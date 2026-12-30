@@ -1,0 +1,13 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_occupancies": [[[0.9, 0.1]], [[0.8, 0.2]], [[0.7, 0.3]], [[0.6, 0.4]], [[0.5, 0.5]], [[0.4, 0.6]], [[0.3, 0.7]], [[0.2, 0.8]], [[0.1, 0.9]]], "sublattice_configurations": [[["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]]]},
+  "conditions": {"P": 101325, "T": 1753},
+  "output": "HM_MIX",
+  "values": [[[1287, 2334, 3122, 3636, 3859, 3772, 3360, 2605, 1491]]],
+  "weight": 0.833,
+  "reference": "Turchanin1994",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Turchanin1994",
+  "comment": "Integral enthalpy of mixing of liquid Cu-Ni at 1753 K from the calorimetric study of Turchanin et al. (1994), evaluated at x(Ni) = 0.1-0.9 from the equation reported in Turchanin2007 (p. 471): Delta H = x(Ni)(1 - x(Ni))(14.02 + 2.83 x(Ni)) kJ/mol (the paper measured partial enthalpies of Ni at x(Ni) = 0-0.48 and of Cu at x(Ni) = 0.46-1 in seven experiments; the individual points are not tabulated in Turchanin2007). Reported uncertainty: +-0.6 kJ/mol for the maximum, 3.9 +- 0.6 kJ/mol (Turchanin2007, p. 471); used for all values = +-600 J/mol of atoms, encoded as weight = 500 J/mol (ESPEI's default standard deviation of HM data) / 600 J/mol = 0.833."
+}

@@ -1,0 +1,20 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [[["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]]],
+    "sublattice_occupancies": [[[0.399, 0.601]], [[0.298, 0.702]], [[0.194, 0.806]], [[0.089, 0.911]]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1739
+  },
+  "output": "HM_MIX",
+  "values": [[[3173, 2801, 2130, 1062]]],
+  "reference": "Stolz1993",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Stolz1993",
+  "comment": "Fig. 4 of Turchanin2007, cross (x) markers. Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [21] markers of the same figure reproduce the expression dH = x(1-x)(14.02+2.83x) kJ/mol quoted in the text to within 4 J/mol. Converted kJ/mol -> J/mol-atom. HM_MIX of the liquid relative to pure liquid Cu and pure liquid Ni at the same T. ATTRIBUTION CAVEAT: the legend labels the crosses \"[17], 1733-1763 K\", but the text states that [20] (Stolz et al., 1739 K) determined the integral mixing enthalpy of four alloys with x(Ni)=0.601-0.911, which matches these four markers (digitized x=0.6007, 0.7018, 0.8058, 0.9109); we assume the legend symbols for [17] and [20] are swapped and assign these points to [20]. End compositions set to the values stated in the text (0.601, 0.911); the two inner compositions are digitized."
+}

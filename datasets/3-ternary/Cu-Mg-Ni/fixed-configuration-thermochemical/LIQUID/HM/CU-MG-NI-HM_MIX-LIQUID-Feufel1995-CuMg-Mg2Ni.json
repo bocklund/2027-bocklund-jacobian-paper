@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_occupancies": [[[0.312, 0.667, 0.021]], [[0.286, 0.667, 0.047]], [[0.264, 0.667, 0.069]], [[0.3037, 0.6803, 0.016]], [[0.2874, 0.6796, 0.033]], [[0.273, 0.679, 0.048]], [[0.2596, 0.6784, 0.062]], [[0.2462, 0.6778, 0.076]], [[0.2347, 0.6773, 0.088]]], "sublattice_configurations": [[["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]], [["CU", "MG", "NI"]]]},
+  "conditions": {"P": 101325, "T": 1008},
+  "output": "HM_MIX",
+  "values": [[[-7700.0, -8200.0, -8600.0, -7500.0, -7900.0, -8200.0, -8600.0, -9000.0, -9200.0]]],
+  "weight": 0.625,
+  "reference": "Feufel1995",
+  "bibtex": "Feufel1995",
+  "comment": "Integral enthalpy of mixing of liquid Cu-Mg-Ni alloys at 1008 K along the sections Cu(x)Mg(1-x)-Mg0.667Ni0.333, starting from liquid Mg0.667Cu0.333 and Mg0.681Cu0.319, Feufel and Sommer (1995), Table 8 (simultaneous additions of Mg and Ni in the ratio 2:1; mole fraction of Ni as tabulated, the Mg and Cu fractions follow from the section). The tabulated values include the binary enthalpy of the starting alloy (-7.1 and -7.0 kJ/mol), which is not included as a separate point. Reference states liquid Cu, Mg and Ni; per mole of atoms. The partial enthalpies of Mg in Table 9 of the paper are not included (no corresponding ESPEI property). Reported uncertainty: standard deviation of Delta H increasing along each series, 'of the order of +-0.3-0.8 kJ/mol' for the last values (p. 46); the upper bound 0.8 kJ/mol is used for all values = +-800 J/mol of atoms, encoded as weight = 500 J/mol (ESPEI's default standard deviation of HM data) / 800 J/mol = 0.625."
+}

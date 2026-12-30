@@ -1,0 +1,14 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["CUMG2", "LAVES_C15", "LIQUID", "MG2NI"],
+  "conditions": {"P": 101325, "T": [813.15]},
+  "output": "ZPF",
+  "values": [
+    [["LIQUID", ["MG", "NI"], [0.65, 0.015]], ["MG2NI", ["MG", "NI"], [null, null]], ["LAVES_C15", ["MG", "NI"], [null, null]], ["CUMG2", ["MG", "NI"], [null, null]]]
+  ],
+  "reference": "Mikheeva1956",
+  "bibtex": "Xiong2008",
+  "primary_source": "Mikheeva1956",
+  "weight": 7.0,
+  "comment": "Transition reaction U3 L + NiMg2 = Cu2Mg + CuMg2 at 540 C with liquid composition 33.5 at.% Cu, 65.0 at.% Mg, 1.5 at.% Ni, listed as experimental ('+ [17]') in Table 1 of Xiong et al. (2008), ref. 17 = Mikheeva and Babayan (1956). The solid-phase compositions are not given. Gorsse and Shiflet (2002, Table 4) list a different experimental value for this reaction (813 K, L = 29 Cu, 68 Mg, 3 Ni at.%), attributed to Ipser et al. (1995) and Chang et al. (1979). Weight 7 = 1000 J/mol / (14.38 J/mol/K x 10 K), with 10 K the standard deviation of the temperature (the source states no uncertainty) and 14.38 J/mol/K the sensitivity of the ZPF residual to the temperature at the fit."
+}

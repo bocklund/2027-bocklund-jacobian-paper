@@ -1,0 +1,4 @@
+# Style of the figures of the paper: Times text and STIX math, which match the Times of the journal
+font.family: serif
+font.serif: Times, Times New Roman, STIXGeneral
+mathtext.fontset: stix

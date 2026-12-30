@@ -1,0 +1,22 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["FCC_A1", "LIQUID"],
+  "conditions": {
+    "P": 101325,
+    "T": [1420.9324452901997, 1510.6089438629876, 1561.6317792578498, 1584.8239771646051, 1631.2083729781161, 1682.2312083729782, 1697.6926736441485]
+  },
+  "output": "ZPF",
+  "values": [
+    [["LIQUID", ["NI"], [0.10077519379844957]], ["FCC_A1", ["NI"], [null]]],
+    [["LIQUID", ["NI"], [0.3145994832041342]], ["FCC_A1", ["NI"], [null]]],
+    [["LIQUID", ["NI"], [0.4735142118863048]], ["FCC_A1", ["NI"], [null]]],
+    [["LIQUID", ["NI"], [0.5161498708010335]], ["FCC_A1", ["NI"], [null]]],
+    [["LIQUID", ["NI"], [0.6453488372093021]], ["FCC_A1", ["NI"], [null]]],
+    [["LIQUID", ["NI"], [0.8171834625322993]], ["FCC_A1", ["NI"], [null]]],
+    [["LIQUID", ["NI"], [0.8662790697674416]], ["FCC_A1", ["NI"], [null]]]
+  ],
+  "bibtex": "Islam2013",
+  "primary_source": "Predel1971",
+  "reference": "Predel1971",
+  "comment": "Data digizied from Figure 4-5 in Islam Thesis (2013)"
+}

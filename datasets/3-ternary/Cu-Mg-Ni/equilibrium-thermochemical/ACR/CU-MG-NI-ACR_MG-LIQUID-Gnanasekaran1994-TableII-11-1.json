@@ -1,0 +1,11 @@
+{
+  "components": ["CU", "MG", "NI", "VA"],
+  "phases": ["LIQUID"],
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1125, "X_MG": 1.0, "X_NI": 0.0}},
+  "conditions": {"P": 101325, "T": 1125, "X_MG": [0.8145], "X_NI": [0.09275]},
+  "output": "ACR_MG",
+  "values": [[[0.7215]]],
+  "reference": "Gnanasekaran1994",
+  "bibtex": "Gnanasekaran1994",
+  "comment": "Gnanasekaran and Ipser (1994), Table II (p. 66), isopleth x_Cu/x_Ni = 1.0, run 11 (T_R = 1099.5 K, 19 days), sample 1: 81.45 at.% Mg, sample temperature T_s = 1125 K, marked * in the table (single-phase liquid); transcribed from the table. The table gives no activities: a(Mg) = P(Mg, T_R)/P(Mg, T_s) (isopiestic method, the paper's Eq. [2]), computed here with the paper's fit to the vapour pressure of pure liquid Mg from Chase et al. (1985), log10(P/bar) = 5.0409 - 6876.2 K/T (Eq. [3]); a(Mg) = 0.7215, relative to pure liquid Mg at the sample temperature. x_Ni = (1 - x_Mg)/(1 + 1.0) from the nominal Cu:Ni ratio of the master alloy. One dataset per sample, because each sample has its own temperature. Not used: the samples without * (in multiphase regions), the activities of hypothetical metastable-liquid samples interpolated along the equilibrium curves, and the activities converted to 1173 K (Figs. 8-10), which use partial enthalpies weighted to agree with the calorimetry of Feufel and Sommer. The same measurements appear, with other run numbers and only as figures, in Gnanasekaran and Ipser (1993), J. Non-Cryst. Solids 156-158, 384. Stated uncertainties: composition at most 0.2 at.%, temperatures about 2 K; none for the activity."
+}

@@ -1,0 +1,16 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["CUMG2", "HCP_A3", "MG2NI"],
+  "conditions": {"P": 101325, "T": [723.15]},
+  "output": "ZPF",
+  "values": [
+    [
+      ["MG2NI", ["MG", "NI"], [0.6666666666666666, 0.083333]],
+      ["HCP_A3", ["MG", "NI"], [null, null]],
+      ["CUMG2", ["MG", "NI"], [null, null]]
+    ]
+  ],
+  "reference": "IpserGnanasekaran1995",
+  "bibtex": "IpserGnanasekaran1995",
+  "comment": "Three-phase equilibrium Mg2Ni + Mg + CuMg2 (MG2NI + HCP_A3 + CUMG2) at 450 C (723.15 K) from the X-ray powder diffraction of the 71 at.% Mg alloys (Guinier, annealed at 450 C for about three weeks; p. 188), Ipser, Gnanasekaran, Boser and Mikler (1995), text p. 190 and Fig. 5 ('+: phase boundary from X-ray measurements', drawn at 22.1 at.% Cu, 451 C): 'The sample with 23.0 at.% Cu showed the first signs of the CuMg2-phase, corresponding to the three-phase field (CuMg2 + Mg2Ni + Mg). From this it can be concluded that the boundary between two-phase and three-phase fields is at about 22 at.% Cu (see Fig. 7). Extrapolating this phase boundary to 66.7 at.% Mg with the assumption that Mg does not dissolve any Cu or Ni (cf. Karonik et al. [7]), one obtains the limit of the solid solution of Cu in Mg2Ni at approx. 25 at.% for a temperature of 450 C' (also the abstract). Encoding: the Mg2Ni vertex of the tie-triangle at 25 at.% Cu, x(Mg) = 2/3 exactly, x(Ni) = 1/3 - 0.25; Mg and CuMg2 unspecified (Mg pure is an assumption; CuMg2 with about 1 at.% Ni, Table 3, cannot be held by the (Cu)(Mg)2 model). The 25 at.% is derived (the measured quantity is the 22 at.% Cu boundary on the 71 at.% Mg line, bracketed by the alloys with 19.3 (two-phase) and 23.0 at.% Cu (three-phase), with the lattice parameters of Fig. 7 levelling off at about 22 at.% Cu); a point on the edge of a tie-triangle cannot be encoded as a ZPF vertex. The 28.3 at.% Cu alloy showed no Mg2Ni (two-phase CuMg2 + Mg), which gives no vertex either."
+}

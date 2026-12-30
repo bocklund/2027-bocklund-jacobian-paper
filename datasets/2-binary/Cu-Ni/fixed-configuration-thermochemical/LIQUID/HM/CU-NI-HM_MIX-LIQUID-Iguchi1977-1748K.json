@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1], "sublattice_occupancies": [[[0.299, 0.701]], [[0.396, 0.604]], [[0.195, 0.805]], [[0.1, 0.9]], [[0.498, 0.502]], [[0.599, 0.401]], [[0.698, 0.302]], [[0.797, 0.203]], [[0.897, 0.103]], [[0.8, 0.2]], [[0.398, 0.602]], [[0.202, 0.798]], [[0.103, 0.897]], [[0.298, 0.702]], [[0.699, 0.301]], [[0.601, 0.399]]], "sublattice_configurations": [[["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]]]},
+  "conditions": {"P": 101325, "T": 1748},
+  "output": "HM_MIX",
+  "values": [[[3410.0, 4204.9, 3158.9, 1589.9, 4456.0, 4686.1, 4246.8, 2301.2, 1380.7, 2970.6, 3535.5, 2426.7, 1799.1, 3786.5, 3451.8, 3912.0]]],
+  "weight": [0.978, 0.793, 1.06, 2.1, 0.748, 0.711, 0.785, 1.45, 2.41, 1.12, 0.943, 1.37, 1.85, 0.88, 0.966, 0.852],
+  "reference": "Iguchi1977",
+  "bibtex": "Iguchi1977",
+  "comment": "Integral enthalpy of mixing of liquid Ni-Cu alloys at 1475 +- 15 C (1748 K) from isothermal mixing calorimetry, Iguchi, Tozaki, Kakizaki, Ban-ya and Fuwa (1977), Table 1: heats NC-1 to NC-8 measured with the cylindrical molybdenum heater under 3-5 mmHg Ar, NC-9 to NC-18 with the molybdenum winding heater under 1 atm Ar (x(Cu) and heat of mixing in cal/g-atom as tabulated; 1 cal = 4.184 J). Reference states liquid Cu and liquid Ni; per mole of atoms. The authors estimate the errors at about +-15 %. Reported uncertainty: +-15 % of each value (abstract); encoded as one weight per value, weight = 500 J/mol (ESPEI's default standard deviation of HM data) / uncertainty of the value."
+}

@@ -1,0 +1,14 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["FCC_A1"],
+  "conditions": {"P": 101325, "T": [612.7, 673.0]},
+  "output": "ZPF",
+  "values": [
+    [["FCC_A1", ["NI"], [0.52]], ["FCC_A1", ["NI"], [null]]],
+    [["FCC_A1", ["NI"], [0.765]], ["FCC_A1", ["NI"], [null]]]
+  ],
+  "reference": "Pawel1965",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Pawel1965",
+  "comment": "Digitized from Turchanin2007 Fig. 3 (fcc miscibility gap), open-circle markers '[13]' = Pawel & Stansbury (1965). Physical meaning (per Turchanin2007 text): adiabatic-calorimetry specific-heat curves of alloys with x_Ni = 0.52 and 0.77 show small jumps that 'may be associated with solid immiscibility'; the points 'calculated in [13] and indicating the miscibility gap boundaries' are plotted. Each point is therefore interpreted as the temperature at which an alloy of fixed overall composition crosses the (Cu,Ni) binodal, i.e. a single-phase FCC_A1 of the alloy composition in equilibrium with a second FCC_A1 of unknown composition (null). Plotted x_Ni = 0.520 and 0.765 (text: 0.52 and 0.77). CAVEATS: the evidence is indirect and speculative (Cp anomalies, not a phase-separation observation; the primary paper was not accessible to confirm the temperatures or whether the points are binodal vs. spinodal estimates); both points lie above Turchanin's own calculated binodal (calc. ~599 K at x=0.52 and ~581 K at x=0.765). Consider a low weight. Marker centres from PDF vector paths; axes calibrated by linear fit to the tick marks (6.64 K per pt; calibration checked against the plotted Cu/Ni melting points 1357.77/1728.3 K, within 0.5 K, and the calculated critical point, 605.7 K vs. 605-606 K stated). Estimated uncertainty ~0.003 x_Ni and ~3 K."
+}

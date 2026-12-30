@@ -1,0 +1,11 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["LIQUID"],
+  "reference_state": {"phases": ["FCC_A1"], "conditions": {"P": 101325, "T": 1673.15, "X_NI": 1.0}},
+  "conditions": {"P": 101325, "T": 1673.15, "X_NI": [0.081, 0.12, 0.153, 0.172, 0.207, 0.258, 0.283, 0.302, 0.347, 0.395, 0.399, 0.473, 0.548, 0.617, 0.628, 0.708, 0.759]},
+  "output": "ACR_NI",
+  "values": [[[0.1867, 0.2622, 0.3197, 0.3441, 0.3883, 0.4498, 0.4814, 0.4936, 0.5485, 0.6036, 0.6027, 0.6623, 0.7148, 0.7535, 0.7535, 0.7943, 0.8246]]],
+  "reference": "Kulkarni1973",
+  "bibtex": "Kulkarni1973",
+  "comment": "Activity of Ni in liquid Cu-Ni alloys at 1400 C (1673.15 K) with solid (fcc) Ni as the standard state, calculated from the emf values of Kulkarni and Johnson (1973), Table I (cell Ni(s) + NiO / stabilized zirconia / Ni (liq. Cu-Ni) + NiO), as a_Ni = exp(-2FE/RT) with F = 96485.33 C/mol and R = 8.314463 J/(mol K), which is the relation used by the authors. The copper activities of the paper are obtained by Gibbs-Duhem integration of the same data and are not included."
+}

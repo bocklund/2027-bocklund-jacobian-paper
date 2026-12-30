@@ -1,0 +1,24 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["LIQUID"],
+  "reference_state": {
+    "phases": ["LIQUID"],
+    "conditions": {
+      "P": 101325,
+      "T": 1703,
+      "X_CU": 1.0
+    }
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1703,
+    "X_NI": [0.1018, 0.201, 0.308, 0.403, 0.504, 0.603, 0.703, 0.8017]
+  },
+  "output": "ACR_CU",
+  "weight": 0.25,
+  "values": [[[0.928, 0.87, 0.804, 0.768, 0.723, 0.677, 0.587, 0.45]]],
+  "reference": "Berezutskii1987",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Berezutskii1987",
+  "comment": "Fig. 5 of Turchanin2007, open squares, legend \"[25], 1703 K\" (ref. [25], Knudsen effusion, activity of Cu in liquid alloys). Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [26] markers of the same figure reproduce the quoted excess Gibbs energy expression of [26] to within 0.0006 in activity. The squares lie on the decreasing (a_Cu) side, consistent with the text (\"activities of copper at 1703 K\"). Reference state: pure liquid Cu at 1703 K. End compositions set to the range stated in the text (x(Ni)=0.1018-0.8017; digitized 0.1014 and 0.8022); inner compositions digitized. Turchanin2007 notes these data show larger positive deviations than [23, 24] and gave them a smaller weight in its optimization. At 1703 K the most Ni-rich alloys (x(Ni)=0.8) are close to the liquidus; the authors report them as melts. Weight 0.25 (standard deviation 2000 J/mol): an Mey (Calphad 16 (1992) 255) and Turchanin2007 both gave these data a smaller weight in their assessments because they deviate from the other activity data of the liquid."
+}

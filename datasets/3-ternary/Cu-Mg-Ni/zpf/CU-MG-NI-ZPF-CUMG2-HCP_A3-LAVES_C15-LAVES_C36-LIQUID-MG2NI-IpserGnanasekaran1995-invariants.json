@@ -1,0 +1,24 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["CUMG2", "HCP_A3", "LAVES_C15", "LAVES_C36", "LIQUID", "MG2NI"],
+  "conditions": {"P": 101325, "T": [753.15, 931.15]},
+  "output": "ZPF",
+  "values": [
+    [
+      ["LIQUID", ["MG", "NI"], [0.84, 0.01]],
+      ["HCP_A3", ["MG", "NI"], [null, null]],
+      ["MG2NI", ["MG", "NI"], [0.6666666666666666, 0.080808]],
+      ["CUMG2", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.67, 0.08]],
+      ["LAVES_C36", ["MG", "NI"], [0.34, 0.61]],
+      ["MG2NI", ["MG", "NI"], [0.6666666666666666, 0.121212]],
+      ["LAVES_C15", ["MG", "NI"], [0.34, 0.25]]
+    ]
+  ],
+  "reference": "IpserGnanasekaran1995",
+  "bibtex": "IpserGnanasekaran1995",
+  "weight": 9.7,
+  "comment": "Invariant four-phase equilibria of Table 3 of Ipser, Gnanasekaran, Boser and Mikler (1995), p. 191 ('Approximate composition of the phases participating in four-phase equilibria'), transcribed, at.% (Cu, Mg, Ni), T in C converted to K (+273.15): I1 (ternary eutectic L = Mg2Ni + CuMg2 + Mg) at 480 C: L (15, 84, 1) [footnote a: 'Value taken from Chang et al. [2]'], Mg (0, 100, 0), Mg2Ni (25, 67, 8), CuMg2 (32, 67, 1); II2 (L + MgNi2 = Mg2Ni + Cu2Mg) at 658 C: L (25, 67, 8), MgNi2 (5, 34, 61), Mg2Ni (21, 67, 12), Cu2Mg (41, 34, 25); II3 (L + Cu2Mg = CuMg2 + Mg2Ni) at 540 C: L (29, 68, 3), Cu2Mg (65, 35, 0) [footnote a on Cu2Mg: 'Value taken from Chang et al. [2]'; footnote b on 35: 'Homogeneity limit of binary Cu2Mg at 540 C according to Bagnoud and Feschotte [15]'], Mg2Ni (25, 67, 8), CuMg2 (32, 67, 1). The fourth reaction of Table 3, II1 at 808 C, is in a separate dataset (all its data 'were taken from Fehrenbach et al. [6]', p. 191). What is measured and what is estimated (text pp. 190-191): only the II2 temperature, 658 +- 3 C, is measured here (DTA, Figs. 2-4). The I1 and II3 temperatures (480 and 540 C) 'were taken from the literature [2]' (the compilation of Chang et al. 1979) because no isopleth intersects them. No phase composition was measured directly: the compositions are 'estimated from the present results', i.e. read from the authors' construction (the isopleths of Figs. 2-5 and the liquidus projection of Fig. 6), except the I1 liquid and the II3 Cu2Mg, which are taken from Chang et al., and the Cu2Mg Mg content at II3 from Bagnoud and Feschotte. The Mg2Ni Cu content at I1 and II3 (25 at.% Cu) is the 450 C XRD solubility limit extrapolated from 71 to 66.7 at.% Mg (p. 190; at II3 'higher than 22 at.%, probably somewhere between 22 and 25 at.%', p. 191); the CuMg2 content of about 1 at.% Ni and the 'practically pure Mg' are estimates, said to agree with Karonik et al. (1983). Phase names: Mg = HCP_A3, Mg2Ni = MG2NI, CuMg2 = CUMG2, MgNi2 = LAVES_C36, Cu2Mg = LAVES_C15. Encoding: Mg2Ni at x(Mg) = 2/3 exactly with the reported Cu:Ni ratio (25:8 and 21:12; the printed 67 at.% Mg is the rounded stoichiometry); CuMg2 (reported with 1 at.% Ni, which the (Cu)(Mg)2 model cannot hold) and Mg (an assumption, 'practically pure') left unspecified. The I1 and II3 temperatures are therefore those of Chang et al., not measurements of this paper; Chang's liquidus surface was 'based mainly on the results of thermal analyses by Mikheeva and Babayan [3]' (p. 186), so the 540 C of II3 is probably the same measurement as the 540 C of the Xiong2008-Mikheeva1956 dataset. II3 is not encoded: its temperature is that of Chang et al. and its liquid an estimate, and the measurement it rests on is Mikheeva and Babayan (1956), whose U3 liquid (Xiong2008-Mikheeva1956 dataset) also agrees better with the assessment of Xiong et al. (2008). Weight 9.7 = 1000 J/mol / (10.26 J/mol/K x 10 K), with 10 K the larger of the stated uncertainty (II2, 3 C) and 10 K and 10.26 J/mol/K the sensitivity of the ZPF residual to the temperature at the fit."
+}

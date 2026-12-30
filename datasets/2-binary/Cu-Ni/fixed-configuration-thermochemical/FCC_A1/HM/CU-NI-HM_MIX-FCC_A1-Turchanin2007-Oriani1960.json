@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [1, 1], "sublattice_configurations": [[["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]], [["CU", "NI"], ["VA"]]], "sublattice_occupancies": [[[0.971, 0.029], [1.0]], [[0.95, 0.05], [1.0]], [[0.7913, 0.2087], [1.0]], [[0.6761, 0.3239], [1.0]], [[0.579, 0.421], [1.0]], [[0.4638, 0.5362], [1.0]], [[0.3862, 0.6138], [1.0]], [[0.2848, 0.7152], [1.0]], [[0.1877, 0.8123], [1.0]], [[0.1036, 0.8964], [1.0]], [[0.079, 0.921], [1.0]]]},
+  "conditions": {"P": 101325, "T": 913},
+  "output": "HM_MIX",
+  "values": [[[56, 69, 568, 1229, 1324, 1568, 1418, 1650, 1581, 770, 610]]],
+  "reference": "Oriani1960",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Oriani1960",
+  "comment": "Fig. 6 of Turchanin2007, open diamonds, legend \"[29], 913 K\" (ref. [29]: Oriani and Murphy, dissolution calorimetry in liquid tin), 11 points. Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks (residuals below 0.002 kJ/mol). Converted kJ/mol -> J/mol-atom. Mixing enthalpy of the fcc solid solution relative to fcc Cu and fcc Ni at the same T. Islam (2013, thesis, Fig. 4-7a) plots the same two series with the labels of Oriani and Murphy and of Elford et al. interchanged; the attribution and temperatures of Turchanin2007 are used here (its text, p. 472, describes [29] as dissolution calorimetry in liquid tin giving mixing enthalpies at 913 K and [30] as high-temperature adiabatic calorimetry at 773 K). The originals were not available."
+}

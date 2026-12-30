@@ -1,0 +1,48 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["LAVES_C15", "LAVES_C36", "LIQUID"],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1151.55,
+      1185.05,
+      1222.75,
+      1246.85,
+      1261.45,
+      1279.45,
+      1292.85,
+      1307.85,
+      1317.55,
+      1340.25,
+      1353.55,
+      1352.45,
+      1358.75,
+      1382.85,
+      1394.05,
+      1420.15
+    ]
+  },
+  "output": "ZPF",
+  "values": [
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.117]], ["LAVES_C15", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.17]], ["LAVES_C15", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.223]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.274]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.303]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.338]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.371]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.39]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.412]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.45]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.48]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.51]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.539]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.571]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.6]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.657]], ["LAVES_C36", ["MG", "NI"], [null, null]]]
+  ],
+  "reference": "Mikheeva1956",
+  "bibtex": "Xiong2008",
+  "primary_source": "Mikheeva1956",
+  "comment": "Liquidus of Mikheeva and Babayan (1956) on the Cu2Mg-Ni2Mg section (the method is not stated in either assessment; according to Gorsse and Shiflet 2002, p. 64, they proposed a continuous Cu2Mg-Ni2Mg solid solution), the filled triangles of Fig. 4 of Xiong et al. (2008). Digitized from Fig. 4 of Xiong et al. (2008), p. 677 ('Calculated vertical section at 33.3 at.% Mg'; legend 'Experimental data: filled circle & open square Lieser and Witte, 1952 [16]; filled triangle Mikheeva and Babayan, 1956 [17]'; the caption's 'compared with the DTA measurements by Ipser et al. [23]' is wrong, no Ipser data are drawn), rendered at 600 dpi (the embedded raster is about 200 dpi). Axes calibrated on the tick marks x(Ni) = 0-0.6 (frame right edge = 0.667) and T = 700-1200 C (residuals below 0.0003 and 0.6 C); marker centres read as bounding-box centres (triangles: apex to base, 2 C above the centroid), checked by plotting the converted points back onto the figure. Reading uncertainty about +/-0.003 in x(Ni) and +/-2 C; the Ni2Mg melting point of Lieser and Witte reads 1145 C here against 1142.85 C (1416 K) in Jacobs and Spencer (1998), Table 3. The section is Cu2Mg-Ni2Mg, x(Mg) = 1/3 (the figure says x(Mg) = 0.333). T in K = C + 273.15. Triangles, read as (x(Ni), T in C): (0.117, 878.4), (0.170, 911.9), (0.223, 949.6), (0.274, 973.7), (0.303, 988.3), (0.338, 1006.3), (0.371, 1019.7), (0.390, 1034.7), (0.412, 1044.4), (0.450, 1067.1), (0.480, 1080.4), (0.510, 1079.3), (0.539, 1085.6), (0.571, 1109.7), (0.600, 1120.9), (0.657, 1147.0). Encoded as LIQUID at the alloy composition with the primary solid unknown: LAVES_C15 (Cu2Mg) for x(Ni) <= 0.170 and LAVES_C36 (Ni2Mg) for x(Ni) >= 0.223, following the peritectic of Lieser and Witte (1952) and Xiong's calculation (peritectic liquid at x(Ni) = 0.18), not the authors' single solid solution. Xiong et al. used this liquidus in their optimization (p. 676: it confirms Lieser and Witte's liquidus 'within estimated experimental errors'). Left out: the binary end points (0.000, 786.7), (0.668, 1142.8) (Cu2Mg and Ni2Mg melting; the triangle at x(Ni) = 0.657 next to it is kept as drawn, although it may be the Ni2Mg alloy displaced to avoid overlap). The only other Mikheeva and Babayan value in X08, the U3 liquid of Table 1, is in CU-MG-NI-ZPF-CUMG2-LAVES_C15-LIQUID-MG2NI-Xiong2008-Mikheeva1956-invariants.json. Xiong's liquidus projection (Fig. 11) shows only Fehrenbach et al.'s data."
+}

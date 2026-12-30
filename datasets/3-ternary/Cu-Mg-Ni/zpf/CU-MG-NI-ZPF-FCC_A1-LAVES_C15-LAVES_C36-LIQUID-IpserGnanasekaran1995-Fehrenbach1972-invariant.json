@@ -1,0 +1,19 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["FCC_A1", "LAVES_C15", "LAVES_C36", "LIQUID"],
+  "conditions": {"P": 101325, "T": [1081.15]},
+  "output": "ZPF",
+  "values": [
+    [
+      ["LIQUID", ["MG", "NI"], [0.2, 0.15]],
+      ["LAVES_C36", ["MG", "NI"], [0.32, 0.63]],
+      ["LAVES_C15", ["MG", "NI"], [0.32, 0.23]],
+      ["FCC_A1", ["MG", "NI"], [0.05, 0.23]]
+    ]
+  ],
+  "reference": "IpserGnanasekaran1995",
+  "bibtex": "IpserGnanasekaran1995",
+  "primary_source": "Fehrenbach1972",
+  "weight": 4.0,
+  "comment": "Invariant four-phase equilibrium II1 (L + MgNi2 = (Cu,Ni) + Cu2Mg) at 808 C, Table 3 of Ipser, Gnanasekaran, Boser and Mikler (1995), p. 191, transcribed, at.% (Cu, Mg, Ni): L (65, 20, 15), Cu2Mg (45, 32, 23), MgNi2 (5, 32, 63), (Cu,Ni) (72, 5, 23); 808 C converted to K (+273.15). The text (p. 191) says 'All data pertinent to this latter invariant reaction were taken from Fehrenbach et al. [6]', so this is a secondary version of Fehrenbach, Kerr and Niessen (1972) (their four-phase point P'E2' at 808 C, the 808 C section of their Fig. 5b, the Ni2Mg microprobe analysis of 3-7 at.% Cu and 63 at.% Ni and the Cu2Mg composition PR'); Ipser et al. do not say how the compositions were read from that paper. Phase names: MgNi2 = LAVES_C36, Cu2Mg = LAVES_C15, (Cu,Ni) = FCC_A1. All four compositions are reachable by the phase models and are encoded as printed. The same values are in Table 1 of Xiong et al. (2008) and Table 4 of Gorsse and Shiflet (2002). Weight 4, outside the temperature rule of the other invariants: the phase compositions of this dataset are out of reach of the fit (MgNi2 with 5 at.% Cu against 21 at.% in the U1 of Xiong et al.), so its residual does not measure a temperature error alone, and at the weight of the rule (15) it pulls the FCC Cu-Ni description away from the Cu-Ni FCC enthalpies of mixing."
+}

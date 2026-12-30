@@ -1,0 +1,23 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "reference_state": {
+    "phases": ["FCC_A1"],
+    "conditions": {
+      "P": 101325,
+      "T": 1273,
+      "X_NI": 1.0
+    }
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1273,
+    "X_NI": [0.175, 0.413, 0.488, 0.605, 0.819]
+  },
+  "output": "ACR_NI",
+  "values": [[[0.351, 0.586, 0.651, 0.737, 0.84]]],
+  "reference": "Kontopoulos1978",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Kontopoulos1978",
+  "comment": "Fig. 7 of Turchanin2007, open diamonds, legend \"[33], 1273 K\" (ref. [33], emf with solid oxide electrolyte between 1173 and 1373 K; isotherm a_Ni at 1273 K). Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [34] marker (x=0.0998, a=0.3103) matches the value in the text (x=0.1, a_Ni=0.31). Reference state: pure fcc Ni at 1273 K."
+}

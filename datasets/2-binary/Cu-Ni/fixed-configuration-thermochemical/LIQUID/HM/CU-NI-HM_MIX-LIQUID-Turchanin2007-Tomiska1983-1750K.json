@@ -1,0 +1,20 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [[["CU", "NI"]]],
+    "sublattice_occupancies": [[[0.462, 0.538]]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1750
+  },
+  "output": "HM_MIX",
+  "values": [[[2915]]],
+  "reference": "Tomiska1983",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Tomiska1983",
+  "comment": "Numerical value from the text of Turchanin2007 (p. 471): Knudsen-cell mass spectrometry of liquid alloys (x(Ni)=0.0754-0.8588, T about 1750 K) gave a maximum integral mixing enthalpy of 2.915 kJ/mol at x(Ni)=0.538 (consistent with the enthalpy part of the quoted excess Gibbs energy expression, dH = x(1-x)(11589 + 1789(2x-1)) J/mol). Converted kJ/mol -> J/mol-atom. Reference states: pure liquid Cu and Ni. This is an indirect (second-law, temperature-derivative) enthalpy, so it is less certain than calorimetric values."
+}

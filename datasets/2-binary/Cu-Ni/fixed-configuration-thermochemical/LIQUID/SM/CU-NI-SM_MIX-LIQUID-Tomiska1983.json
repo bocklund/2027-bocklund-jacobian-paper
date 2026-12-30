@@ -1,0 +1,35 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]]
+    ],
+    "sublattice_occupancies": [
+      [[0.9, 0.1]],
+      [[0.8, 0.2]],
+      [[0.7, 0.3]],
+      [[0.6, 0.4]],
+      [[0.5, 0.5]],
+      [[0.4, 0.6]],
+      [[0.30000000000000004, 0.7]],
+      [[0.19999999999999996, 0.8]]
+    ]
+  },
+  "conditions": {"P": 101325, "T": 1750},
+  "output": "SM_MIX",
+  "excluded_model_contributions": ["idmix"],
+  "values": [[[-0.1695, -0.2824, -0.3457, -0.3666, -0.3523, -0.3097, -0.2461, -0.1685]]],
+  "bibtex": "Tomiska1983",
+  "reference": "Tomiska1983",
+  "comment": "Excess entropy of mixing of the liquid from Tomiska and Neckel (1983), Eq. 4 and Table 2: S_E = x(1-x)(A1 + A2 (2x-1)) with x = x(Ni), A1 = -1.409 and A2 = 0.593 J/mol/K, which the authors determined from the temperature dependence of their Knudsen-cell mass spectrometry (about 15 temperatures per alloy, up to 1800 K, x(Ni) = 0.0754-0.8588), evaluated at x(Ni) = 0.1-0.8. No uncertainty is stated."
+}

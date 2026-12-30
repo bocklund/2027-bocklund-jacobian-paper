@@ -1,0 +1,23 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "reference_state": {
+    "phases": ["FCC_A1"],
+    "conditions": {
+      "P": 101325,
+      "T": 1000,
+      "X_NI": 1.0
+    }
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1000,
+    "X_NI": [0.1]
+  },
+  "output": "ACR_NI",
+  "values": [[[0.31]]],
+  "reference": "Gachon1980",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Gachon1980",
+  "comment": "Value stated in the text of Turchanin2007 (p. 472): ref. [34] determined (emf with solid oxide electrolyte, as described by Turchanin2007) the activity of fcc Ni a_Ni=0.31 in the solid alloy with x(Ni)=0.1 at 1000 K; also plotted in Fig. 7 as \"+\" (legend \"[34], 1000 K\"; digitized x=0.0998, a=0.3103). Reference state: pure fcc Ni at 1000 K."
+}

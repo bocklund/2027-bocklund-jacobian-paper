@@ -1,0 +1,20 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [[["CU", "NI"], ["VA"]]],
+    "sublattice_occupancies": [[[0.5, 0.5], [1.0]]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 995
+  },
+  "output": "HM_MIX",
+  "values": [[[2279]]],
+  "reference": "Kubaschewski1958",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Kubaschewski1958",
+  "comment": "Fig. 6 of Turchanin2007, open down-triangle, legend \"[27], 995 K\" (ref. [27]: calorimetric mixing enthalpy of the equiatomic solid alloy at 995 K). Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the model curve maximum (1.79 kJ/mol at x(Ni)=0.573) matches the value in the text (1.8 kJ/mol at 0.58), and the [27] marker sits at x(Ni)=0.500 (equiatomic alloy, as stated). Converted kJ/mol -> J/mol-atom. Mixing enthalpy of the fcc solid solution relative to fcc Cu and fcc Ni at the same T."
+}

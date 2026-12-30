@@ -1,0 +1,35 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_configurations": [
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]],
+      [["CU", "NI"], ["VA"]]
+    ],
+    "sublattice_occupancies": [
+      [[0.8971, 0.1029], [1.0]],
+      [[0.7884, 0.2116], [1.0]],
+      [[0.7043, 0.2957], [1.0]],
+      [[0.6044, 0.3956], [1.0]],
+      [[0.492, 0.508], [1.0]],
+      [[0.2551, 0.7449], [1.0]],
+      [[0.1928, 0.8072], [1.0]],
+      [[0.0928, 0.9072], [1.0]]
+    ]
+  },
+  "conditions": {"P": 101325, "T": 773},
+  "output": "HM_MIX",
+  "values": [[[512, 959, 1285, 1461, 1148, 1272, 1444, 1285]]],
+  "reference": "Elford1969",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Elford1969",
+  "comment": "Fig. 6 of Turchanin2007, open squares, legend \"[30], 773 K\" (ref. [30]: Elford, Mueller and Kubaschewski, high-temperature adiabatic calorimetry), 9 points. Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks (residuals below 0.002 kJ/mol). Converted kJ/mol -> J/mol-atom. Mixing enthalpy of the fcc solid solution relative to fcc Cu and fcc Ni at the same T. Islam (2013, thesis, Fig. 4-7a) plots the same two series with the labels of Oriani and Murphy and of Elford et al. interchanged; the attribution and temperatures of Turchanin2007 are used here (its text, p. 472, describes [29] as dissolution calorimetry in liquid tin giving mixing enthalpies at 913 K and [30] as high-temperature adiabatic calorimetry at 773 K). The originals were not available. The point at x(Ni) = 0.6558 (365 J/mol) is left out, because an Mey (Calphad 16 (1992) 255) notes the break in the enthalpy of mixing near x(Ni) = 0.65 in the data of Elford et al. and of Oriani and Murphy, which Elford et al. attribute to a non-equilibrium state of the alloys."
+}

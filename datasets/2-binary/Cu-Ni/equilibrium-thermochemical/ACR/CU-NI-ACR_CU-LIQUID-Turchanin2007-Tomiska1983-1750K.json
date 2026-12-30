@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["LIQUID"],
+  "reference_state": {"phases": ["LIQUID"], "conditions": {"P": 101325, "T": 1750, "X_CU": 1.0}},
+  "conditions": {"P": 101325, "T": 1750, "X_NI": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]},
+  "output": "ACR_CU",
+  "values": [[[0.908, 0.828, 0.757, 0.692, 0.628, 0.56, 0.479, 0.374, 0.224]]],
+  "reference": "Tomiska1983",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Tomiska1983",
+  "comment": "Fig. 5 of Turchanin2007, open down-triangles, legend \"[26], 1750 K\". Per the text these are not measured points but activities that Turchanin2007 calculated at T=1750 K from the excess Gibbs energy expression of [26] (Knudsen-cell mass spectrometry, x(Ni)=0.0754-0.8588): dGex = x(1-x)(11589 + 1.409T + (1789 - 0.593T)(2x-1)) J/mol. Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [26] markers of the same figure reproduce the quoted excess Gibbs energy expression of [26] to within 0.0006 in activity. The digitized values agree with that expression to within 0.0006. The x(Ni)=0.9 point plotted by Turchanin2007 lies outside the measured range (an extrapolation of the fit) and is included as plotted; it was extracted from the vector paths in the same way. This file: the decreasing branch (a_Cu, curve labelled a_Cu^1750). Reference state: pure liquid Cu at 1750 K."
+}

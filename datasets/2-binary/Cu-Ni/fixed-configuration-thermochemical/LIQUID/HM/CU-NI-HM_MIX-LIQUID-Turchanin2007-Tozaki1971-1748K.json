@@ -1,0 +1,40 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]],
+      [["CU", "NI"]]
+    ],
+    "sublattice_occupancies": [
+      [[0.9, 0.1]],
+      [[0.8, 0.2]],
+      [[0.7, 0.3]],
+      [[0.6, 0.4]],
+      [[0.5, 0.5]],
+      [[0.4, 0.6]],
+      [[0.3, 0.7]],
+      [[0.2, 0.8]],
+      [[0.1, 0.9]]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1748
+  },
+  "output": "HM_MIX",
+  "values": [[[1232, 2688, 4094, 4399, 4572, 3964, 3623, 2841, 1739]]],
+  "reference": "Tozaki1971",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Tozaki1971",
+  "comment": "Fig. 4 of Turchanin2007, open circles (drawn as octagons). Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [21] markers of the same figure reproduce the expression dH = x(1-x)(14.02+2.83x) kJ/mol quoted in the text to within 4 J/mol. Converted kJ/mol -> J/mol-atom. HM_MIX of the liquid relative to pure liquid Cu and pure liquid Ni at the same T. ATTRIBUTION CAVEAT: the figure legend labels the circles \"[20], 1739 K\" and the crosses \"[17], 1733-1763 K\", but the text states that [20] (Stolz et al.) measured only four alloys with x(Ni)=0.601-0.911, which matches the four cross markers exactly (x=0.601, 0.702, 0.806, 0.911), whereas the circles are nine points at x=0.1...0.9. The text also attributes to [17] a maximum of about 4.4 kJ/mol near x(Ni)=0.45, which is close to the circles (4.40 at 0.4, 4.57 at 0.5) and far from the crosses (max 3.17). We therefore assume the two legend symbols are swapped and assign the circles to [17] Tozaki et al. (1971). The legend gives 1733-1763 K (text: 1739-1763 K) without per-point temperatures; T=1748 K (midpoint of the legend range) is used as a representative temperature."
+}

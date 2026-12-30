@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "reference_state": {"phases": ["FCC_A1"], "conditions": {"P": 101325, "T": 1000, "X_NI": 1.0}},
+  "conditions": {"P": 101325, "T": 1000, "X_NI": [0.1, 0.199, 0.3, 0.399, 0.499, 0.6, 0.7, 0.8, 0.9]},
+  "output": "ACR_NI",
+  "values": [[[0.28, 0.461, 0.588, 0.709, 0.763, 0.839, 0.848, 0.871, 0.914]]],
+  "bibtex": "Islam2013",
+  "primary_source": "Rapp1962",
+  "reference": "Rapp1962",
+  "comment": "Digitized Figure 4-7b in Islam Thesis 2013 "
+}

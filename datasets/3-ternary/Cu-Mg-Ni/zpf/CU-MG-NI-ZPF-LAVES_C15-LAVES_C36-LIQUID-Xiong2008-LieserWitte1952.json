@@ -1,0 +1,46 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["LAVES_C15", "LAVES_C36", "LIQUID"],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1141.15,
+      1190.35,
+      1204.95,
+      1225.85,
+      1258.35,
+      1283.45,
+      1306.05,
+      1332.55,
+      1359.45,
+      1386.95,
+      1082.55,
+      1089.85,
+      1102.45,
+      1118.15,
+      1169.25
+    ]
+  },
+  "output": "ZPF",
+  "values": [
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.066]], ["LAVES_C15", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.133]], ["LAVES_C15", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.167]], ["LAVES_C15", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.2]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.267]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.335]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.401]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.467]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.534]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.3333333333333333, 0.6]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LAVES_C15", ["MG", "NI"], [0.3333333333333333, 0.066]], ["LIQUID", ["MG", "NI"], [null, null]]],
+    [["LAVES_C15", ["MG", "NI"], [0.3333333333333333, 0.133]], ["LIQUID", ["MG", "NI"], [null, null]]],
+    [["LAVES_C15", ["MG", "NI"], [0.3333333333333333, 0.167]], ["LIQUID", ["MG", "NI"], [null, null]]],
+    [["LAVES_C15", ["MG", "NI"], [0.3333333333333333, 0.2]], ["LIQUID", ["MG", "NI"], [null, null]]],
+    [["LAVES_C15", ["MG", "NI"], [0.3333333333333333, 0.268]], ["LIQUID", ["MG", "NI"], [null, null]]]
+  ],
+  "reference": "LieserWitte1952",
+  "bibtex": "Xiong2008",
+  "primary_source": "LieserWitte1952",
+  "comment": "Liquidus and Cu2Mg solidus of Lieser and Witte (1952) on the Cu2Mg-Ni2Mg section (thermal analysis, metallography and X-ray diffraction according to Xiong et al. (2008), p. 676; Gorsse and Shiflet (2002), p. 64, say microscopy and electron microprobe analysis). Digitized from Fig. 4 of Xiong et al. (2008), p. 677 ('Calculated vertical section at 33.3 at.% Mg'; legend 'Experimental data: filled circle & open square Lieser and Witte, 1952 [16]; filled triangle Mikheeva and Babayan, 1956 [17]'; the caption's 'compared with the DTA measurements by Ipser et al. [23]' is wrong, no Ipser data are drawn), rendered at 600 dpi (the embedded raster is about 200 dpi). Axes calibrated on the tick marks x(Ni) = 0-0.6 (frame right edge = 0.667) and T = 700-1200 C (residuals below 0.0003 and 0.6 C); marker centres read as bounding-box centres (triangles: apex to base, 2 C above the centroid), checked by plotting the converted points back onto the figure. Reading uncertainty about +/-0.003 in x(Ni) and +/-2 C; the Ni2Mg melting point of Lieser and Witte reads 1145 C here against 1142.85 C (1416 K) in Jacobs and Spencer (1998), Table 3. The section is Cu2Mg-Ni2Mg, x(Mg) = 1/3 (the figure says x(Mg) = 0.333). T in K = C + 273.15. Filled circles, read as (x(Ni), T in C): upper series (0.066, 868.0), (0.133, 917.2), (0.167, 931.8), (0.200, 952.7), (0.267, 985.2), (0.335, 1010.3), (0.401, 1032.9), (0.467, 1059.4), (0.534, 1086.3), (0.600, 1113.8); lower series (0.066, 809.4), (0.133, 816.7), (0.167, 829.3), (0.200, 845.0), (0.268, 896.1). The alloys lie within 0.002 of x(Ni) = (2/3) * 0.1, 0.2, 0.25, 0.3, 0.4, ..., 0.9, i.e. Ni/(Cu+Ni) in steps of 0.1 (plus 0.25); the read values are kept. Interpretation (Lieser and Witte as reported by Gorsse and Shiflet, p. 64: a peritectic between Cu2Mg and Ni2Mg, about 26 at.% Ni soluble in Cu2Mg): upper series = liquidus, encoded as LIQUID at the alloy composition with the primary solid unknown, LAVES_C15 (Cu2Mg) for x(Ni) <= 0.167 and LAVES_C36 (Ni2Mg) for x(Ni) >= 0.200 (the alloys at 0.200-0.333 show the about 932 C peritectic arrest below their liquidus, so Ni2Mg is primary there; the x(Ni) = 0.167 liquidus at 932 C is at the peritectic temperature itself and may be at the peritectic liquid; Xiong's calculation has Cu2Mg primary there); lower series = solidus of the Cu2Mg solid solution, encoded as LAVES_C15 at the alloy composition (single-phase below the solidus, x(Ni) <= 0.267 within the reported 26 at.% Ni solubility, at the limit for 0.267) with the liquid unknown. Xiong et al. used these liquidus and solidus data in their optimization (p. 676). Left out: the peritectic arrests at about 932 C (0.200, 933.9), (0.267, 931.8), (0.335, 932.7) (alloys inside L + Cu2Mg + Ni2Mg; no phase compositions are given); the open squares (solidus of the Ni2Mg solid solution, rejected by Xiong et al.); the binary end points (0.001, 813.6), (0.667, 1145.2) (Cu2Mg melting, 20 C above the 793 +/- 4 C of Bagnoud and Feschotte (1978); Ni2Mg melting, already in MG-NI-ZPF-LAVES_C36-LIQUID-Jacobs1998-LieserWitte1952-invariants.json from Jacobs and Spencer's table). Questionable: Lieser and Witte's 25 at.% Cu in Ni2Mg, rejected by Xiong et al., makes their solid-state interpretation doubtful; their liquidus lies 20-30 C above that of Mikheeva and Babayan (interpolated) for x(Ni) <= 0.2, as their Cu2Mg melting point lies 27 C above Mikheeva and Babayan's, and within 15 C of it for x(Ni) >= 0.33 (Xiong et al.: 'confirmed ... within estimated experimental errors')."
+}

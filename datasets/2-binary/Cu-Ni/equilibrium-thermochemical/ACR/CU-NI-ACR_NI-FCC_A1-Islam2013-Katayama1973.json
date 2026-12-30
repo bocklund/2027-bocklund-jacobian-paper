@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "reference_state": {"phases": ["FCC_A1"], "conditions": {"P": 101325, "T": 1273, "X_NI": 1.0}},
+  "conditions": {"P": 101325, "T": 1273, "X_NI": [0.0495, 0.0997, 0.205, 0.297, 0.372, 0.528, 0.689, 0.849]},
+  "output": "ACR_NI",
+  "values": [[[0.156, 0.259, 0.433, 0.527, 0.601, 0.686, 0.801, 0.858]]],
+  "bibtex": "Islam2013",
+  "primary_source": "Katayama1973",
+  "reference": "Katayama1973",
+  "comment": "Digitized Figure 4-7b in Islam Thesis 2013"
+}

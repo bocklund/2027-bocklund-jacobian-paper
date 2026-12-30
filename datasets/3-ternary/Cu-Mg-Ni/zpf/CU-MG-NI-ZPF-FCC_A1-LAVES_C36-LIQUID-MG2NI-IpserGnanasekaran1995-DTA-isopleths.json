@@ -1,0 +1,69 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["FCC_A1", "LAVES_C36", "LIQUID", "MG2NI"],
+  "conditions": {
+    "P": 101325,
+    "T": [
+      1139.25,
+      1190.45,
+      1213.55,
+      1144.85,
+      1066.75,
+      1031.85,
+      950.25,
+      946.95,
+      807.65,
+      1299.15,
+      1299.25,
+      1289.85,
+      1264.35,
+      1198.85,
+      1118.55,
+      979.85,
+      955.95,
+      880.45,
+      1280.15,
+      1288.85,
+      1276.85,
+      999.45,
+      970.35
+    ]
+  },
+  "output": "ZPF",
+  "values": [
+    [["LIQUID", ["MG", "NI"], [0.202, 0.266]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.277, 0.241]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.361, 0.213]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.487, 0.171]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.542, 0.152667]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.607, 0.131]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [
+      ["LIQUID", ["MG", "NI"], [0.662, 0.112667]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]],
+      ["MG2NI", ["MG", "NI"], [null, null]]
+    ],
+    [["LIQUID", ["MG", "NI"], [0.708, 0.097333]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.867, 0.044333]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.33, 0.335]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.343, 0.3285]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.358, 0.321]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.424, 0.288]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.493, 0.2535]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.592, 0.204]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [
+      ["LIQUID", ["MG", "NI"], [0.668, 0.166]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]],
+      ["MG2NI", ["MG", "NI"], [null, null]]
+    ],
+    [["LIQUID", ["MG", "NI"], [0.737, 0.1315]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.815, 0.0925]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.154, 0.564]], ["FCC_A1", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.277, 0.482]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.513, 0.324667]], ["LAVES_C36", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.697, 0.202]], ["MG2NI", ["MG", "NI"], [null, null]]],
+    [["LIQUID", ["MG", "NI"], [0.756, 0.162667]], ["MG2NI", ["MG", "NI"], [null, null]]]
+  ],
+  "reference": "IpserGnanasekaran1995",
+  "bibtex": "IpserGnanasekaran1995",
+  "comment": "Liquidus arrests from DTA (heating and cooling at 2 K/min, alloys annealed 2-6 weeks at 400-500 C in sealed iron crucibles with graphite inserts; p. 187-188) of the alloys of Table 1 (p. 187) on the isopleths x(Cu)/x(Ni) = 2.0 (Fig. 2, p. 188), 1.0 (Fig. 3, p. 188) and 0.5 (Fig. 4, p. 189) of Ipser, Gnanasekaran, Boser and Mikler (1995). Marker centres digitized from the 300 dpi page images: each axis calibrated on its labelled ticks on both opposite edges of the frame (piecewise linear between ticks, iso-lines straight between the two edges; the scan is rotated by about 0.2-0.3 degrees), marker centres read on zoomed crops (reading uncertainty about 2 px = 1.5 C); the x position only identifies the alloy, whose Table 1 composition is used (x(Ni) = (1 - x(Mg))/(1 + ratio); the authors give +-0.2 at.% for these alloys and +-3 C for the temperatures, more for the weak liquidus effects, p. 189). Legend (Fig. 2): '^, v: liquidus on heating or cooling, resp.'. Where an alloy has both a heating and a cooling marker, the encoded T is their mean (for a ^ directly above a v, drawn as a diamond, or a ^ and v overlapping, the centre of the pair; the mean does not depend on whether the symbols are centred on the point); a single marker is used as read (+- half a symbol height, about 6 C, if the symbol is drawn beside rather than on its point). In C, alloy at.% Mg (markers read -> encoded): Fig. 2: 20.2 (cooling 866 -> 866 C); 27.7 (heating/cooling diamond 917 -> 917 C); 36.1 (heating/cooling overlapping 940 -> 940 C); 48.7 (heating 880, cooling 863 -> 872 C); 54.2 (heating 809, cooling 779 -> 794 C); 60.7 (heating 759 -> 759 C); 66.2 (heating/cooling diamond 677 -> 677 C); 70.8 (heating/cooling overlapping 674 -> 674 C); 86.7 (heating/cooling diamond 535 -> 535 C); Fig. 3: 33.0 (heating 1026 -> 1026 C); 34.3 (heating 1026 -> 1026 C); 35.8 (heating 1017 -> 1017 C); 42.4 (heating 991 -> 991 C); 49.3 (heating 938, cooling 914 -> 926 C); 59.2 (heating 845 -> 845 C); 66.8 (heating/cooling overlapping 707 -> 707 C); 73.7 (heating/cooling overlapping 683 -> 683 C); 81.5 (heating/cooling diamond 607 -> 607 C); Fig. 4: 15.4 (heating 1007 -> 1007 C); 27.7 (heating/cooling diamond 1016 -> 1016 C); 51.3 (cooling 1004 -> 1004 C); 69.7 (heating/cooling diamond 726 -> 726 C); 75.6 (heating/cooling overlapping 697 -> 697 C). Encoding: LIQUID at the alloy composition with the primary phase unspecified, the primary phase taken from the phase field the authors draw directly below the liquidus: (Cu,Ni) = FCC_A1 for 15.4 at.% Mg in Fig. 4; MgNi2 = LAVES_C36 from 20.2 to 60.7 at.% Mg (Fig. 2), 33.0 to 59.2 (Fig. 3) and 27.7 to 51.3 (Fig. 4); Mg2Ni = MG2NI above 69 at.% Mg. At 66.2 at.% Mg (Fig. 2) and 66.8 at.% Mg (Fig. 3) the drawn liquidus changes from the MgNi2 to the Mg2Ni branch exactly at the marker (the authors put the monovariant L + MgNi2 + Mg2Ni at this arrest), so these two are encoded as the three-phase equilibrium LIQUID + LAVES_C36 + MG2NI with the liquid at the alloy composition. The 20.2 at.% Mg cooling arrest (Fig. 2) sits about 14 C above the drawn kink between the (Cu,Ni) and MgNi2 branches (about 19.3 at.% Mg, 852 C), on the dashed MgNi2 branch. Not encoded: the 'other thermal effects' (open circles: invariant arrests at 808 and 658 C, monovariant and solidus-type effects of alloys in multiphase fields, for which the source gives no phase compositions); the '+' points, which are the isopiestic liquidus points of Table 2 (separate dataset); the markers of the 71 at.% Mg alloys also drawn in Figs. 2-4 (19.3 at.% Cu in Fig. 2, the two 14.5 at.% Cu alloys in Fig. 3, 9.5 and 10.2 at.% Cu in Fig. 4), which are taken from Fig. 5 (dataset -71Mg). Questionable: the DTA was limited to below 1060 C, so the Ni-rich alloys near the MgNi2 liquidus maximum have no liquidus (36.7 and 42.2 at.% Mg in Fig. 4); the authors state that their thermal effects between 67 and 90 at.% Mg were 'several degrees higher than expected' (p. 191); the 70.8 at.% Mg alloy of Fig. 2 (674 C) and the 71.0 at.% Mg, 19.3 at.% Cu alloy of Fig. 5 (nearly the same composition, 641 C) differ by 33 C, and the authors' line follows the 70.8 at.% Mg point."
+}

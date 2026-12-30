@@ -1,0 +1,11 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["FCC_A1", "FCC_A1"],
+  "conditions": {"P": 101325, "T": [521.0751665080877]},
+  "output": "ZPF",
+  "values": [[["FCC_A1", ["NI"], [0.47545219638242886]], ["FCC_A1", ["NI"], [null]]]],
+  "bibtex": "Islam2013",
+  "primary_source": "Mozer1968",
+  "reference": "Mozer1968",
+  "comment": "Data digizied from Figure 4-5 in Islam Thesis (2013)"
+}

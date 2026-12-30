@@ -1,0 +1,20 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [[["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]]],
+    "sublattice_occupancies": [[[0.95, 0.05]], [[0.9, 0.1]], [[0.85, 0.15]]]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1473
+  },
+  "output": "HM_MIX",
+  "values": [[[530, 1009, 1429]]],
+  "reference": "Dokken1965",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Dokken1965",
+  "comment": "Fig. 4 of Turchanin2007, open diamonds, legend \"[15], 1473 K\" (ref. [15] Dokken and Elliott, calorimetry, x(Ni)=0-0.15). Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [21] markers of the same figure reproduce the expression dH = x(1-x)(14.02+2.83x) kJ/mol quoted in the text to within 4 J/mol. Converted kJ/mol -> J/mol-atom. HM_MIX of the liquid relative to pure liquid Cu and pure liquid Ni at the same T; 1473 K is below the Ni melting point (1728 K), so the Ni reference is supercooled liquid Ni (conversion of the original solid-Ni dissolution data to the liquid reference not described in Turchanin2007)."
+}

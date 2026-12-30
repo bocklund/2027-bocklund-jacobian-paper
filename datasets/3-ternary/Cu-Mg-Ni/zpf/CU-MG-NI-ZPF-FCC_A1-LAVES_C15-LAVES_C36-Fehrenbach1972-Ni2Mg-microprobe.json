@@ -1,0 +1,16 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["FCC_A1", "LAVES_C15", "LAVES_C36"],
+  "conditions": {"P": 101325, "T": [1073.15]},
+  "output": "ZPF",
+  "values": [
+    [
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C15", ["MG", "NI"], [null, null]],
+      ["LAVES_C36", ["MG", "NI"], [0.32, 0.63]]
+    ]
+  ],
+  "reference": "Fehrenbach1972",
+  "bibtex": "Fehrenbach1972",
+  "comment": "Microprobe composition of Ni2Mg (LAVES_C36) in alloys homogenized at 800 C, text of Fehrenbach, Kerr and Niessen (1972), pp. 1169-1170: 'Additional alloys containing 35 at.% Ni, 48 Cu, 17 Mg and 46 at.% Ni, 39 Cu, 15 Mg and homogenized at 800 C for 70 h also consisted of three phases: alpha, Cu2Mg and Ni2Mg. The results of microprobe analysis on the Ni2Mg phase in homogenized alloys indicated a copper content of between 3 and 7 at.% and a nickel concentration of 63 at.%.' Encoding: the three-phase equilibrium alpha + Cu2Mg + Ni2Mg (FCC_A1 + LAVES_C15 + LAVES_C36) at 1073.15 K (800 C + 273.15), with LAVES_C36 at 5 at.% Cu (midpoint of 3-7), 63 at.% Ni and 32 at.% Mg by difference (x(Mg) = 0.32, x(Ni) = 0.63; the stated range gives x(Mg) 0.30-0.34); FCC_A1 and LAVES_C15 unknown (not analysed). Questionable: the text does not say which homogenized alloys were analysed; the sentence follows the two 800 C alloys, but the trough alloys with more than 16 at.% Ni (homogenized at 700 C) also contained Ni2Mg. The phase assemblage of the two alloys themselves gives no vertex composition and is not encoded. On p. 1172 the second alloy is called '42 at.% Ni', against 46 at.% Ni on p. 1170 (39 + 15 + 46 = 100)."
+}

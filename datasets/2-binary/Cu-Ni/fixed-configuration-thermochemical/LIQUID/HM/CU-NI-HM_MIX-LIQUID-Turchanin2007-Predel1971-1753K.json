@@ -1,0 +1,27 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["LIQUID"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1],
+    "sublattice_configurations": [[["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]], [["CU", "NI"]]],
+    "sublattice_occupancies": [
+      [[0.691, 0.309]],
+      [[0.538, 0.462]],
+      [[0.479, 0.521]],
+      [[0.362, 0.638]],
+      [[0.188, 0.812]],
+      [[0.136, 0.864]]
+    ]
+  },
+  "conditions": {
+    "P": 101325,
+    "T": 1753
+  },
+  "output": "HM_MIX",
+  "values": [[[1565, 1913, 2551, 2225, 1652, 1007]]],
+  "reference": "Predel1971",
+  "bibtex": "Turchanin2007",
+  "primary_source": "Predel1971",
+  "comment": "Fig. 4 of Turchanin2007, open up-triangles, legend \"[4], 1753 K\" (ref. [4] Predel and Mohs, mixing calorimetry of liquid Ni and Cu). Digitized by extracting the exact marker-center coordinates from the vector paths of the PDF figure with PyMuPDF (each marker is drawn with a short tick starting at its center); axes calibrated linearly from the tick marks. Calibration check: the [21] markers of the same figure reproduce the expression dH = x(1-x)(14.02+2.83x) kJ/mol quoted in the text to within 4 J/mol. Converted kJ/mol -> J/mol-atom. HM_MIX of the liquid relative to pure liquid Cu and pure liquid Ni at the same T (both liquids stable at 1753 K). Turchanin2007 notes these values are less endothermic than the other calorimetric data [17, 18, 20, 21]; they were still used in its optimization."
+}

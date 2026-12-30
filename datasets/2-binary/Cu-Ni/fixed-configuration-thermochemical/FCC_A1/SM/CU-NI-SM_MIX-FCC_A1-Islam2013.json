@@ -1,0 +1,18 @@
+{
+  "components": ["CU", "NI", "VA"],
+  "phases": ["FCC_A1"],
+  "solver": {
+    "mode": "manual",
+    "sublattice_site_ratios": [1, 1],
+    "sublattice_occupancies": [[[0.5, 0.5], [1.0]]],
+    "sublattice_configurations": [[["CU", "NI"], ["VA"]]]
+  },
+  "conditions": {"P": 101325, "T": 300},
+  "output": "SM_MIX",
+  "values": [[[-2]]],
+  "excluded_model_contributions": ["idmix"],
+  "weight": 0.0001,
+  "bibtex": "Islam2013",
+  "reference": "Islam2013",
+  "comment": "Estimated based on parameters in Islam Thesis 2013"
+}

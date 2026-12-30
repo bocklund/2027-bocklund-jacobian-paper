@@ -1,0 +1,12 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["LAVES_C15"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [2, 1], "sublattice_occupancies": [[[0.95, 0.05], [1.0]], [[0.9, 0.1], [1.0]], [[0.9, 0.1], [1.0]], [[0.9, 0.1], [1.0]], [[0.85, 0.15], [1.0]], [[0.8, 0.2], [1.0]], [[0.75, 0.25], [1.0]], [[0.65, 0.35], [1.0]], [[0.6, 0.4], [1.0]]], "sublattice_configurations": [[["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]], [["CU", "NI"], ["MG"]]]},
+  "conditions": {"P": 101325, "T": 298.15},
+  "output": "HM_FORM",
+  "values": [[[-8845.0, -7188.0, -6853.0, -6485.0, -11360.0, -10824.0, -12129.0, -12326.0, -12790.0]]],
+  "weight": [0.47, 0.58, 0.6075, 0.6425, 0.3675, 0.385, 0.3425, 0.3375, 0.325],
+  "reference": "PredelRuge1972b",
+  "bibtex": "PredelRuge1972b",
+  "comment": "Enthalpy of formation (per mole of atoms, from hcp Mg, fcc Cu and fcc Ni) of Mg(Cu,Ni)2 solid solutions with the MgCu2 (C15) structure on the section MgCu2-MgNi2, from tin-solution calorimetry (alloys homogenized 1 week at 650 C), Predel and Ruge (1972b), Abb. 3, digitized from a 400 dpi rendering (axes calibrated on the 0-40 mol% and -1 to -4 kcal/g-atom grid lines; reading uncertainty about 0.02 kcal/g-atom). Compositions are taken as the nominal 5, 10 (three samples), 15, 20, 25, 35 and 40 mol% MgNi2 (read positions within 0.4 mol% of these), i.e. Mg(Cu(1-y)Ni(y))2 with y = mol fraction MgNi2, encoded as the C15 configuration (Cu,Ni)2Mg. 1 cal = 4.184 J. The temperature of the calorimetric reference state is not stated in the part of the paper examined; taken as 298 K. The point for pure MgCu2 (-1.92 kcal/g-atom, measured in PredelRuge1972a) is in the binary Cu-Mg dataset and not repeated. The authors give an uncertainty of +-3% for each value. The quasibinary section MgCu2-MgNi2 shown in Abb. 1 is taken from the literature (Lieser and Witte) and is not included. Reported uncertainty: +-3 % of each value ('Fehlergrenze der einzelnen Delta H-Werte'); encoded as one weight per value, weight = 500 J/mol (ESPEI's default standard deviation of HM data) / (4 x the uncertainty of the value), because the MgCu2 reference value of the series (Predel and Ruge 1972a, -8.03 kJ/mol) differs from that of King and Kleppa (-11.17 +- 0.42 kJ/mol) by 13 times the stated 3 %."
+}

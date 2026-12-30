@@ -1,0 +1,14 @@
+{
+  "components": ["CU", "NI"],
+  "phases": ["FCC_A1", "FCC_A1"],
+  "conditions": {"P": 101325, "T": [598.382492863939, 604.5670789724068]},
+  "output": "ZPF",
+  "values": [
+    [["FCC_A1", ["NI"], [0.36046511627906963]], ["FCC_A1", ["NI"], [null]]],
+    [["FCC_A1", ["NI"], [0.5406976744186044]], ["FCC_A1", ["NI"], [null]]]
+  ],
+  "bibtex": "Islam2013",
+  "primary_source": "Tsakalakos1981",
+  "reference": "Tsakalakos1981",
+  "comment": "Data digizied from Figure 4-5 in Islam Thesis (2013)"
+}

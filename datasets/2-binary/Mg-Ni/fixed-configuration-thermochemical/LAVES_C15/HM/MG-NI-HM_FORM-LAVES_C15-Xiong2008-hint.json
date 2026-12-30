@@ -1,0 +1,12 @@
+{
+  "components": ["MG", "NI"],
+  "phases": ["LAVES_C15"],
+  "solver": {"mode": "manual", "sublattice_site_ratios": [2, 1], "sublattice_configurations": [[["NI"], ["MG"]]]},
+  "conditions": {"P": 101325, "T": 298.15},
+  "output": "HM_FORM",
+  "values": [[[-9362.5]]],
+  "weight": 0.0001,
+  "reference": "Xiong2008",
+  "bibtex": "Xiong2008",
+  "comment": "Model-selection hint (weight 1e-4, like the Jacobs1998 liquid entropy): the enthalpy of formation of Ni2Mg in the C15 structure (LAVES_C15 NI:MG) at 298.15 K, per mole of atoms, calculated from G(LAVES_C15,NI:MG) of Xiong et al. (2008), Table 2, 20000 J per formula unit above Ni2Mg in C36, with the assessment of Xiong et al. assembled in calphad-databases (Cu-Mg-Ni_Xiong2008.tdb). The endmember is metastable and has no measured thermochemistry; the hint makes ESPEI generate its parameter, whose value the ternary phase equilibria then determine."
+}

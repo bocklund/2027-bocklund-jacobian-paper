@@ -1,0 +1,64 @@
+{
+  "components": ["CU", "MG", "NI"],
+  "phases": ["FCC_A1", "LAVES_C15", "LAVES_C36", "LIQUID"],
+  "conditions": {
+    "P": 101325,
+    "T": [1009.85, 1031.95, 1048.85, 1059.15, 1067.15, 1091.15, 1102.15, 1113.75, 1118.05, 1121.15]
+  },
+  "output": "ZPF",
+  "values": [
+    [
+      ["LIQUID", ["MG", "NI"], [0.2168, 0.0235]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C15", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.2165, 0.0476]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C15", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.2092, 0.0726]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C15", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.2085, 0.0933]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C15", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.2056, 0.1151]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C15", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.2028, 0.1643]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.1887, 0.178]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.1961, 0.2153]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.1899, 0.2322]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]]
+    ],
+    [
+      ["LIQUID", ["MG", "NI"], [0.1884, 0.2498]],
+      ["FCC_A1", ["MG", "NI"], [null, null]],
+      ["LAVES_C36", ["MG", "NI"], [null, null]]
+    ]
+  ],
+  "reference": "Fehrenbach1972",
+  "bibtex": "Fehrenbach1972",
+  "comment": "Liquidus arrests of alloys on the monovariant eutectic trough that runs from the Cu-Cu2Mg binary eutectic into the ternary, Table I of Fehrenbach, Kerr and Niessen (1972), p. 1169, transcribed: ingot composition (at.% Cu, Mg, Ni as prepared) and 'Liquidus (average)' arrest in C, converted to K (+273.15) and mole fractions (/100). Method (pp. 1168-1169): thermal analysis of 175 g ingots (induction melted under flux, held at about 1000 C, cooled at about 2 C/min), thermocouples calibrated on the Cu-Cu2Mg eutectic; Mg-rich ingots were diluted with weighed Cu until the cooling curve showed a single liquidus inflection, i.e. the alloy lies on the trough and its liquid becomes doubly saturated at the liquidus. Encoding: the three-phase equilibrium at the liquidus temperature, with the liquid at the alloy composition and the two solids unknown. Phases follow the authors' Fig. 4 (p. 1171): the first five alloys (2.35-11.51 at.% Ni, 736.7-794 C) lie on the trough L + alpha + Cu2Mg (LIQUID + FCC_A1 + LAVES_C15), the last five (16.43-24.98 at.% Ni, 818-848 C) above the four-phase plane at 808 C (their P'E2') on the trough labelled 'L + Ni2Mg + alpha' (LIQUID + FCC_A1 + LAVES_C36); the liquidus kink in Fig. 4 is at about 15.3 at.% Ni, 808 C. The text (pp. 1169, 1172) supports this: Ni2Mg with a dendritic (primary) morphology was found only in the alloys with more than 16 at.% Ni. The Ni analysed by atomic absorption (column Ni*) agrees with the prepared Ni within 0.27 at.% (24.98 at.% Ni alloy not analysed); Cu and Mg were not analysed. The scatter of the liquidus arrests is drawn as error bars in Fig. 4: read from the figure, about +/-2 to +/-7 C (largest for the 17.8 at.% Ni alloy). The points of Fig. 4, digitized (x = prepared at.% Ni), agree with Table I within 2 C. Left out: the solidus arrests of Table I (heating curves after homogenization; the alloys are then in the three-phase or, at 807.5-809 C, four-phase region, so no phase composition is known), and the binary Cu-Cu2Mg eutectic at 0 at.% Ni in Fig. 4 (calibration ingot). Fig. 4 is the vertical section that Xiong et al. (2008) cite as Cu0.769Mg0.231-Cu0.562Ni0.25Mg0.188."
+}
